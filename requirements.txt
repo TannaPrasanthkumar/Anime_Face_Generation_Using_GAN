@@ -1,0 +1,21 @@
+# Core PyTorch packages
+torch # for tensor computations and deep learning models
+torchvision # for vision-related tasks
+
+# Image processing & utilities
+Pillow # for image loading and processing
+numpy # for numerical operations
+tqdm # for progress bars
+matplotlib # for plotting images and graphs
+PIL # Python Imaging Library (Pillow is its fork)
+
+# Optional (recommended for evaluation & metrics)
+pytorch-fid    # for computing FID score (install via pip)
+torchmetrics   # contains InceptionScore implementations and other metrics
+glob           # for file pattern matching
+random        # for random image selection, shuffling, and also for number generation
+zipfile       # for handling zip files
+os           # for operating system dependent functionality
+shutil       # for high-level file operations
+time         # for time-related functions
+json         # for handling JSON data
